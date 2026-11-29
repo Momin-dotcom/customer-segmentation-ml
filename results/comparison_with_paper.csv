@@ -1,0 +1,7 @@
+Algorithm,Metric,Paper's Result,Your Result,Difference,Difference %
+K-Means,Silhouette,0.3041,0.3041,-0.0,-0.01
+K-Means,Calinski-Harabasz,68.96,68.9646,0.0046,0.01
+K-Means,Davies-Bouldin,1.1672,1.1672,0.0,0.0
+Hierarchical,Silhouette,0.3075,0.3075,-0.0,-0.01
+Hierarchical,Calinski-Harabasz,66.17,66.1719,0.0019,0.0
+Hierarchical,Davies-Bouldin,1.1678,1.1678,-0.0,-0.0
